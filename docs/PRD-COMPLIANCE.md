@@ -1,4 +1,4 @@
-﻿# PRD Compliance Tracker
+# PRD Compliance Tracker
 ## AI Trip War Room
 
 Status definitions:
@@ -80,11 +80,11 @@ Do not change a requirement to Verified merely because:
 - a response was mocked.
 
 Attach concrete implementation and test evidence to every Verified status.
-## Latest final-build evidence — 7 December 2026
+## Latest final-build evidence � 7 December 2026
 
 - Latest command: .\mvnw.cmd clean test
 - Result: 93 tests, 0 failures, 0 errors, 0 skipped; BUILD SUCCESS.
-- Executable JAR: 	arget/trip-planner-0.0.1-SNAPSHOT.jar.
+- Executable JAR: 	target/trip-planner-0.0.1-SNAPSHOT.jar.
 - JAR startup reached PostgreSQL successfully. The first attempt encountered port 8080 already occupied by an older Trip Planner process.
 - After resolving the port conflict, login succeeded against the running application.
 - Authenticated GET /api/auth/me returned the expected authenticated-user response.
