@@ -37,3 +37,20 @@ build/
 !.env.example
 *.log
 .idea/
+# Local backups and development evidence
+backup*/
+backups/
+*_backup*/
+*.backup
+*.bak
+*.session-backup
+*.before-*
+*.backup-*
+*.backup.*
+
+# Local test scripts and temporary logs
+board-*-test*.js
+budget-websocket-test.js
+category-budget-websocket-test.js
+websocket-integration-test.js
+error.txt
