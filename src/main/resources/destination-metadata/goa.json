@@ -1,0 +1,42 @@
+{
+    "schemaVersion":  1,
+    "destination":  "Goa",
+    "country":  "India",
+    "currency":  "INR",
+    "locale":  "en-IN",
+    "operationalDefaults":  {
+                                "radiusKm":  2.0,
+                                "bufferMinutes":  30
+                            },
+    "constraintPolicy":  {
+                             "requireBudgetCeiling":  true,
+                             "requireAttendingGroupDietaryCompatibility":  true,
+                             "requireRequestedSlotWithinVenueHours":  true,
+                             "requireValidVenueCoordinates":  true,
+                             "doNotRelaxHardConstraints":  true
+                         },
+    "venueFactsSource":  {
+                             "type":  "postgresql",
+                             "description":  "Active venue catalog records are authoritative for venue names, prices, ratings, popularity, coordinates, dietary tags, descriptions and opening hours."
+                         },
+    "dataGovernance":  {
+                           "inventVenueFacts":  false,
+                           "inventRatings":  false,
+                           "inventPrices":  false,
+                           "inventOpeningHours":  false,
+                           "inventCoordinates":  false,
+                           "allowUnsupportedRecommendations":  false,
+                           "missingDataPolicy":  "Exclude venues when required constraint data is missing. Do not assume compliance."
+                       },
+    "datasetCoverageRequirements":  [
+                                        "At least one venue supporting each dietary constraint used in the demonstration",
+                                        "At least one venue that exceeds a configured budget ceiling",
+                                        "At least one venue with restrictive opening hours",
+                                        "At least one venue with missing or invalid coordinates for exclusion testing"
+                                    ],
+    "rankingWeights":  {
+                           "proximity":  40,
+                           "quality":  30,
+                           "budgetHeadroom":  30
+                       }
+}
