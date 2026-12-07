@@ -1,0 +1,16 @@
+﻿AI TRIP WAR ROOM
+Recommendation Compliance Test
+
+Date: 2026-12-02
+Scenarios: 20
+Test objective:
+Verify budget, dietary, opening-hours, buffer-time,
+proximity and combined hard constraints.
+
+Expected:
+All 20 scenarios must pass.
+
+Note:
+Record actual PASS/FAIL output after execution.
+Synthetic venue ranking values are test fixtures,
+not real-world ratings.

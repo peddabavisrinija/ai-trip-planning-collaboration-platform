@@ -1,0 +1,26 @@
+﻿
+Test                            Expected Actual Status
+----                            -------- ------ ------
+Normal recommendation                  2      2 PASS  
+Budget below both venues               0      0 PASS  
+Budget exactly 950                     1      1 PASS  
+Budget exactly 1000                    2      2 PASS  
+Budget 949.99                          0      0 PASS  
+Missing Halal tag                      0      0 PASS  
+Vegetarian only                        2      2 PASS  
+Vegan only                             2      2 PASS  
+Vegetarian and Vegan                   2      2 PASS  
+Three dietary tags                     2      2 PASS  
+Buffered closing-time violation        0      0 PASS  
+Valid late slot                        2      2 PASS  
+Exact closing-time boundary            2      2 PASS  
+Outside 100 metre radius               0      0 PASS  
+At venue coordinates                   2      2 PASS  
+Outside 500 metre radius               0      0 PASS  
+Early slot venue 2 only                1      1 PASS  
+Morning slot both venues               2      2 PASS  
+Budget plus missing dietary tag        0      0 PASS  
+Budget plus closing violation          0      0 PASS  
+
+
+
